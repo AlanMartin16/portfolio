@@ -2,14 +2,14 @@
   "videos": [
     {
       "title": "Automotive Showreel",
-      "label": "",
-      "desc": "",
+      "label": "Automotive Video",
+      "desc": "Automotive Event, Delivery videos",
       "url": "https://res.cloudinary.com/qnfityal/video/upload/Automotive_for_portfolio_1_prob4.mp4",
       "thumb": "",
       "sec": "",
       "aspect": "16/9",
       "duration": "0:26",
-      "tools": ""
+      "tools": "Made with  Adobe After Effects and DaVinci Resolve"
     },
     {
       "title": "Talking-Head Video",
