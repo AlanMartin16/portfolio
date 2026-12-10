@@ -33,6 +33,17 @@
       "tools": "Adobe After Effects"
     },
     {
+      "title": "Airshow Video",
+      "label": "Highlight Video",
+      "desc": "Airshow Video held in Dubai in 2025",
+      "url": "https://res.cloudinary.com/qnfityal/video/upload/v1794223695/AirShow_Video.mp4",
+      "thumb": "",
+      "sec": "44",
+      "aspect": "16/9",
+      "duration": "0:45",
+      "tools": "Adobe After Effects and DaVinci Resolve"
+    },
+    {
       "title": "NEWPORT BEACH WATERFRONT TOUR",
       "label": "PROPERTY TOUR CUT",
       "desc": "Dynamic luxury home walkthrough featuring kinetic typography, seamless warp whip transitions, high-energy beat sync, and natural light interior grading.",
@@ -51,17 +62,6 @@
       "aspect": "16/9",
       "duration": "0:19",
       "tools": "Adobe After Effects"
-    },
-    {
-      "title": "Airshow Video",
-      "label": "Highlight Video",
-      "desc": "Airshow Video held in Dubai in 2025",
-      "url": "https://res.cloudinary.com/qnfityal/video/upload/v1794223695/AirShow_Video.mp4",
-      "thumb": "",
-      "sec": "44",
-      "aspect": "16/9",
-      "duration": "0:45",
-      "tools": "Adobe After Effects and DaVinci Resolve"
     },
     {
       "title": "THE COVES AT WESLACO TOWNHOMES",
